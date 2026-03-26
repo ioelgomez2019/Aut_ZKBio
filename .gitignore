@@ -1,0 +1,112 @@
+############################################
+# GRADLE
+############################################
+.gradle/
+.gradle-home/
+build/
+**/build/
+
+# Wrapper (sí se sube)
+!gradle/wrapper/gradle-wrapper.jar
+
+############################################
+# JAVA / KOTLIN
+############################################
+*.class
+*.log
+*.tmp
+*.cache
+*.out
+*.swp
+*.lock
+*.jar
+*.war
+*.ear
+
+# Kotlin
+.kotlin/
+
+############################################
+# SERENITY / REPORTES DE TEST
+############################################
+target/site/serenity/
+serenity-report/
+serenity/
+reports/
+allure-results/
+allure-report/
+
+############################################
+# LOGS
+############################################
+logs/
+*.log
+
+############################################
+# IDE - INTELLIJ
+############################################
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+############################################
+# IDE - ECLIPSE
+############################################
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+bin/
+
+############################################
+# IDE - NETBEANS
+############################################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+############################################
+# IDE - VSCODE
+############################################
+.vscode/
+
+############################################
+# SISTEMA OPERATIVO
+############################################
+.DS_Store
+Thumbs.db
+
+############################################
+# ARCHIVOS DE ENTORNO
+############################################
+.env
+.env.*
+*.local
+
+############################################
+# NODE (por si usas herramientas JS)
+############################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+############################################
+# ARCHIVOS TEMPORALES
+############################################
+*.bak
+*.temp
+*.orig
+
+############################################
+# EXCEPCIONES (mantener builds dentro de src)
+############################################
+!**/src/main/**/build/
+!**/src/test/**/build/

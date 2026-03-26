@@ -1,0 +1,5 @@
+{
+  "tipoTransferencia": "TERCEROS_MISMO_BANCO",
+  "cuentaDestino": "001-1234567890",
+  "monto": 25.00
+}
